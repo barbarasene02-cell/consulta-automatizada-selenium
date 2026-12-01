@@ -2,7 +2,6 @@
 
 Script em Python que automatiza a consulta de CPF em uma página HTML local de treinamento, usando Selenium WebDriver.
 
-> **Atenção:** a página contém apenas registros fictícios, criados para fins didáticos. Nenhum dado real é consultado.
 
 ## O que o script faz
 
